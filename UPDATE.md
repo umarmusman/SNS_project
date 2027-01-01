@@ -104,7 +104,7 @@ This leverages the Avalanche Effect, where a single bit change in input causes w
 
 ## 4. Detailed Results Table
 
-| NIST Statistical Test     | Normal (Proportion) | v1 P-Value | v1 (Prop.) | v1 Result | v2 P-Value | v2 (Prop.) | v2 Result |
+| NIST Statistical Test     | Normal (Proportion) | v1 P-Value | v1 (Provisional) | v1 Result | v2 P-Value | v2 (Provisional) | v2 Result |
 |--------------------------|--------------------|------------|------------|-----------|------------|------------|-----------|
 | Frequency (Monobit)      | 25/25              | 0.000000   | 0/25       | FAIL      | 0.186566   | 24/25      | PASS      |
 | Block Frequency          | 25/25              | 0.000000   | 12/25      | FAIL      | 0.003577   | 24/25      | PASS      |
