@@ -104,20 +104,24 @@ This leverages the Avalanche Effect, where a single bit change in input causes w
 
 ## 4. Detailed Results Table
 
-| NIST Statistical Test     | Normal (Proportion) | v1 P-Value | v1 (Provisional) | v1 Result | v2 P-Value | v2 (Provisional) | v2 Result |
-|--------------------------|--------------------|------------|------------|-----------|------------|------------|-----------|
-| Frequency (Monobit)      | 25/25              | 0.000000   | 0/25       | FAIL      | 0.186566   | 24/25      | PASS      |
-| Block Frequency          | 25/25              | 0.000000   | 12/25      | FAIL      | 0.003577   | 24/25      | PASS      |
-| Cumulative Sums          | 25/25              | 0.000000   | 0/25       | FAIL      | 0.002465   | 24/25      | PASS      |
-| Runs                     | 25/25              | 0.000000   | 0/25       | FAIL      | 0.186566   | 25/25      | PASS      |
-| Longest Run              | 23/25              | 0.788728   | 23/25      | PASS      | 0.392456   | 25/25      | PASS      |
-| Rank                     | 25/25              | 0.186566   | 25/25      | PASS      | 0.311542   | 25/25      | PASS      |
-| FFT (Spectral)           | 25/25              | 0.000000   | 0/25       | FAIL      | 0.689019   | 25/25      | PASS      |
-| Non-Overlap Template     | 25/25              | 0.000000   | 0/25       | FAIL      | 0.585209   | 25/25      | PASS      |
-| Overlapping Template     | 25/25              | 0.000000   | 0/25       | FAIL      | 0.585209   | 25/25      | PASS      |
-| Approx. Entropy          | 25/25              | 0.000000   | 0/25       | FAIL      | 0.392456   | 25/25      | PASS      |
-| Serial                   | 24/25              | 0.000000   | 2/25       | FAIL      | 0.078086   | 25/25      | PASS      |
-| Linear Complexity        | 25/25              | 0.242986   | 25/25      | PASS      | 0.041438   | 25/25      | PASS      |
+
+| NIST Statistical Test | Normal (Proportion) | v1 P-Value | v1 (Provisional) | v1 Result | v2 P-Value | v2 (Provisional) | v2 Result |
+|---|---|---|---|---|---|---|---|
+| Frequency | 25/25 | <0.000001 | 0/25 | FAIL (U=1, F=1) | 0.186566 | 24/25 | PASS |
+| BlockFrequency | 25/25 | <0.000001 | 12/25 | FAIL (U=1, F=1) | 0.003577 | 24/25 | PASS |
+| CumulativeSums | 25/25 | <0.000001 | 0/25 | FAIL (U=2, F=2) | 0.002465 | 24/25 | PASS |
+| Runs | 25/25 | <0.000001 | 0/25 | FAIL (U=1, F=1) | 0.186566 | 25/25 | PASS |
+| LongestRun | 23/25 | 0.021262 | 25/25 | PASS | 0.392456 | 25/25 | PASS |
+| Rank | 25/25 | 0.311542 | 25/25 | PASS | 0.585209 | 25/25 | PASS |
+| FFT | 25/25 | <0.000001 | 0/25 | FAIL (U=1, F=1) | 0.689019 | 25/25 | PASS |
+| NonOverlappingTemplate | 23/25 | <0.000001 | 0/25 | FAIL (U=75, F=62) | 0.000014 | 23/25 | FAIL (U=1, F=0) |
+| OverlappingTemplate | 25/25 | <0.000001 | 18/25 | FAIL (U=1, F=1) | 0.585209 | 25/25 | PASS |
+| Universal | 25/25 | 0.015065 | 23/25 | PASS | 0.242986 | 25/25 | PASS |
+| ApproximateEntropy | 25/25 | <0.000001 | 0/25 | FAIL (U=1, F=1) | 0.392456 | 25/25 | PASS |
+| RandomExcursions | 14/15 | not evaluated | not evaluated | NOT EVALUATED | 0.001399 | 15/15 | PASS |
+| RandomExcursionsVariant | 14/15 | not evaluated | not evaluated | NOT EVALUATED | 0.000296 | 14/15 | PASS |
+| Serial | 24/25 | <0.000001 | 2/25 | FAIL (U=1, F=1) | 0.078086 | 25/25 | PASS |
+| LinearComplexity | 25/25 | 0.041438 | 25/25 | PASS | 0.078086 | 24/25 | PASS |
 
 ---
 
